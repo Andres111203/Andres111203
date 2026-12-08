@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-- 🔭 I’m software deeveloper 
+- 🔭 I’m software developer 
 - 🔭 I’m currently improving my cloud security skills
 - :book: I'm Electronics Technologist from the Universidad del Valle, Colombia
 - :book: I'm Systems engineering student at the Universidad del Valle, Colombia
