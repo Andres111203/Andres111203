@@ -1,8 +1,9 @@
 ### Hi there 👋
 
-- 🔭 I’m web developer 
-- 🔭 I’m currently learning ethical hacking
-- :book: I'm Systems engineering student at the Universidad del Valle in Tulua, Colombia
+- 🔭 I’m software deeveloper 
+- 🔭 I’m currently improving my cloud security skills
+- :book: I'm Electronics Technologist from the Universidad del Valle, Colombia
+- :book: I'm Systems engineering student at the Universidad del Valle, Colombia
 
 <!--
 **Andres111203/Andres111203** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
